@@ -11,6 +11,8 @@ from app.config import settings
 from app.routes import medications, payments, reports, users, whatsapp
 from app.security import limiter
 
+import utils.transport
+import utils.session
 tags_metadata = [
     {
         "name": "whatsapp",
